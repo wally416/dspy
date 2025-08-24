@@ -1,0 +1,7 @@
+"park_name","location","established_date","visitor_count","has_camping"
+"Yosemite National Park","California","1890-10-01","4422861","True"
+"Grand Canyon National Park","Arizona","1919-02-26","","True"
+"Zion National Park","Utah","1919-11-19","4320033",""
+"Rocky Mountain National Park","Colorado","","3297798","True"
+"Yellowstone National Park","Wyoming, Montana, Idaho","1872-03-01","4860242","True"
+"Fake Park","Nowhere","2025-01-01","-100","False"

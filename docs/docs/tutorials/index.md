@@ -25,6 +25,7 @@ Welcome to DSPy tutorials! We've organized our tutorials into three main categor
     - [Program Of Thought](program_of_thought/index.ipynb)
     - [Image Generation Prompt iteration](image_generation_prompting/index.ipynb)
     - [Audio](audio/index.ipynb)
+    - [Assessing Park Record Quality](park_records_quality/index.ipynb)
 
 
 - Optimize AI Programs with DSPy
